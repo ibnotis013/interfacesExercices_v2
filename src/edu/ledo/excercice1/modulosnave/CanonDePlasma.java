@@ -1,6 +1,8 @@
-package edu.ledo.excercice1;
+package edu.ledo.excercice1.modulosnave;
 
-public class CanonDePlasma implements ModuloEspacial{
+import edu.ledo.excercice1.interfaces.ModuloEspacial;
+
+public class CanonDePlasma implements ModuloEspacial {
 
     private int municion;
 
@@ -19,7 +21,7 @@ public class CanonDePlasma implements ModuloEspacial{
     @Override
     public void activar() {
         System.out.println("activando el canon de plasma y disparando, municion: "+municion);
-        municion=municion-1;
+        municion=municion-10;
     }
 
     @Override

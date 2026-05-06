@@ -1,4 +1,6 @@
-package edu.ledo.excercice1;
+package edu.ledo.excercice1.naves;
+
+import edu.ledo.excercice1.interfaces.ModuloEspacial;
 
 import java.util.ArrayList;
 import java.util.List;

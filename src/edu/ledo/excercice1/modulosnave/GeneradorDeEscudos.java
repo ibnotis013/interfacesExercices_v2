@@ -1,6 +1,8 @@
-package edu.ledo.excercice1;
+package edu.ledo.excercice1.modulosnave;
 
-public class GeneradorDeEscudos implements ModuloEspacial{
+import edu.ledo.excercice1.interfaces.ModuloEspacial;
+
+public class GeneradorDeEscudos implements ModuloEspacial {
 
     private int nivelEnergia;
 

@@ -1,9 +1,11 @@
-package edu.ledo.excercice1;
+package edu.ledo.excercice1.interfaces;
 
 public interface ModuloEspacial {
 
-    void activar();
-    void desactivar();
-    String obtenerEstado();
+    public void activar();
+
+    public void desactivar();
+
+    public String obtenerEstado();
 
 }
